@@ -1,7 +1,7 @@
 
 # Cyborg Rising for Black Ops 1
 
-**Outpost & Cyborg Theatre** · Zombies Fusion · Plutonium T5 · PC
+**Outpost, Cyborg Theatre & Cyborg Lab** · Zombies Fusion · Plutonium T5 · PC
 
 [![Latest Release](https://img.shields.io/github/v/release/Sottic/Cyborg-Rising---For-Black-Ops-1-?style=for-the-badge&color=d97706&label=Release)](https://github.com/Sottic/Cyborg-Rising---For-Black-Ops-1-/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Sottic/Cyborg-Rising---For-Black-Ops-1-/total?style=for-the-badge&color=2563eb&label=Downloads)](https://github.com/Sottic/Cyborg-Rising---For-Black-Ops-1-/releases)
@@ -32,7 +32,9 @@ Machine Manufacturing Plant - Der Riese
 And an unused version of an Art Deco-styled Kino, which has been added back and done with care.
 
 
-As of this mod, I've done Kino and Outpost; Cyborg Lab coming soon!
+So far I've done Kino, Outpost and Cyborg Lab!
+
+**Updating?** Move your old `Zombies-Fusion` folder out of `mods` first, then drop the new one in. If you merge them, you’ll end up with old files mixed in with the new ones.
 
 ## Gameplay
 
@@ -129,10 +131,10 @@ Keep going without getting downed to earn these perks. You can turn Perk Pops on
 
 | Rounds survived in a row | Reward | What it does |
 | ---: | --- | --- |
-| 5 | Carpenter Soda | Super-fast barrier repairs. The C4 trap behind a repaired barrier explodes when all the boards break again. |
-| 10 | Discount Soda | 10% cashback when you buy something. |
-| 18 | Electro | When a regular enemy hits you, there is a 30% chance it dies from an electric shock. Electro can also power nearby perk machines before power is on. |
-| 30 | Scavenger Soda | Each eligible kill has a 25% chance to drop a bag. Up to 12 bags can be active. Each restores 5% reserve ammo for your held gun or another eligible primary. Excludes Wonder Weapons, Crossbow, Ballistic Knife, and Minigun. |
+| 3 | Carpenter Soda | Super-fast barrier repairs. The C4 trap behind a repaired barrier explodes when all the boards break again. |
+| 6 | Discount Soda | 10% cashback when you buy something. |
+| 9 | Electro | When a regular enemy hits you, there is a 30% chance it dies from an electric shock. Electro can also power nearby perk machines before power is on. |
+| 12 | Scavenger Soda | Each eligible kill has a 25% chance to drop a bag. Up to 12 bags can be active. Each restores 5% reserve ammo for your held gun or another eligible primary. Excludes Wonder Weapons, Crossbow, Ballistic Knife, and Minigun. |
 
 ## Bug Reports
 
