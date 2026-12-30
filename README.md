@@ -28,7 +28,7 @@ Ghost Swamp - Shi no Numa
 
 Machine Manufacturing Plant - Der Riese
 
-And an unused version of an Art Deco-styled Kino, which has been added back and done with care.
+And an unused version of an Art Deco-styled Kino, which has been added back.
 
 
 You can play Cyborg Theatre, Outpost, Cyborg Lab and Ghost Swamp.
