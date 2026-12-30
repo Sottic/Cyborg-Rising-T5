@@ -1,7 +1,6 @@
-
 # Cyborg Rising for Black Ops 1
 
-**Outpost, Cyborg Theatre & Cyborg Lab** · Zombies Fusion · Plutonium T5 · PC
+**Outpost, Cyborg Theatre, Cyborg Lab & Ghost Swamp** · Zombies Fusion · Plutonium T5 · PC
 
 [![Latest Release](https://img.shields.io/github/v/release/Sottic/Cyborg-Rising-T5?style=for-the-badge&color=d97706&label=Release)](https://github.com/Sottic/Cyborg-Rising-T5/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Sottic/Cyborg-Rising-T5/total?style=for-the-badge&color=2563eb&label=Downloads)](https://github.com/Sottic/Cyborg-Rising-T5/releases)
@@ -32,9 +31,14 @@ Machine Manufacturing Plant - Der Riese
 And an unused version of an Art Deco-styled Kino, which has been added back and done with care.
 
 
-So far I've done Kino, Outpost and Cyborg Lab!
+You can play Cyborg Theatre, Outpost, Cyborg Lab and Ghost Swamp.
 
-**Updating?** Move your old `Zombies-Fusion` folder out of `mods` first, then drop the new one in. If you merge them, you’ll end up with old files mixed in with the new ones.
+## Install on PC
+
+1. Close Black Ops and Plutonium. Open `%LOCALAPPDATA%\Plutonium\storage\t5\mods` in File Explorer. Create the `mods` folder if needed.
+2. **Updating? Move the old `Zombies-Fusion` folder out of `mods` first.** Keep it as a backup. Don’t merge the folders.
+3. Extract the ZIP and copy the entire `Zombies-Fusion` folder into `mods`. Check that `mods\Zombies-Fusion\mod.ff` exists.
+4. Start Black Ops in Plutonium T5, load **Zombies Fusion** from **Mods**, then choose **Zombies → Solo → Custom Maps**.
 
 ## Gameplay
 
